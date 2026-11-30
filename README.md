@@ -13,6 +13,8 @@ PowerShell 7, on Windows, macOS or Linux.
 ## Usage
 
 ```powershell
+git clone https://github.com/ulliiiiiiiii/dmarc-digest
+cd dmarc-digest
 ./dmarc-digest.ps1 -Path ./reports
 ./dmarc-digest.ps1 -Path ./reports -ResolveNames          # adds the host name of every sender
 ./dmarc-digest.ps1 -Path ./reports -CsvPath digest.csv    # also saves the table as CSV
